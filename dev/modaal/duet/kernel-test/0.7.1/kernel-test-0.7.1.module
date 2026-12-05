@@ -1,0 +1,151 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.modaal.duet",
+    "module": "kernel-test",
+    "version": "0.7.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.7.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "dev.modaal.duet",
+          "module": "kernel",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "dev.modaal.duet",
+          "module": "shells-compose",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-test",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kernel-test-0.7.1.jar",
+          "url": "kernel-test-0.7.1.jar",
+          "size": 151454,
+          "sha512": "bdf957a4481a60607c01da0630b0e6f437fe623aa17b8adcc97899fa2f817320048710dd42b42337028d9f14dc6073210862528168feb03a793fa59b2c2065b2",
+          "sha256": "ddb995aca84d43fab7b6f64ca74fa42f1004299a83c60683c593d08196da601a",
+          "sha1": "df153293dbdb9cdb4aac60e7f2c6eca01f4bbbe7",
+          "md5": "5f94092cdff65656c0456269ab53a2a2"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-test"
+        },
+        {
+          "group": "dev.modaal.duet",
+          "module": "kernel",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "dev.modaal.duet",
+          "module": "shells-compose",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-test",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-test",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kernel-test-0.7.1.jar",
+          "url": "kernel-test-0.7.1.jar",
+          "size": 151454,
+          "sha512": "bdf957a4481a60607c01da0630b0e6f437fe623aa17b8adcc97899fa2f817320048710dd42b42337028d9f14dc6073210862528168feb03a793fa59b2c2065b2",
+          "sha256": "ddb995aca84d43fab7b6f64ca74fa42f1004299a83c60683c593d08196da601a",
+          "sha1": "df153293dbdb9cdb4aac60e7f2c6eca01f4bbbe7",
+          "md5": "5f94092cdff65656c0456269ab53a2a2"
+        }
+      ]
+    }
+  ]
+}
